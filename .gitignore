@@ -1,0 +1,108 @@
+# Python virtual environment
+venv/
+env/
+.env/
+.venv/
+ENV/
+.Python
+
+# Python bytecode and compilation
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+.installed.cfg
+*.egg
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# Test reports and artifacts
+reports/
+test-results/
+pytest-report.html
+assets/
+report.html
+results/
+
+# Playwright specific
+playwright-report/
+.playwright-screenshots/
+**/test-results/
+**/playwright/.cache/
+**/playwright-report/
+**/blob-report/
+**/playwright/.auth/
+**/videos/
+**/traces/
+**/screenshots/
+**/network/
+.playwright/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.project
+.pydevproject
+.settings/
+.classpath
+.factorypath
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.envrc
+.direnv
+
+# Log files and debugging
+*.log
+logs/
+test-output/
+debug.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Operating System
+.DS_Store
+Thumbs.db
+*.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Database
+*.db
+*.sqlite3
+
+# Other
+.cache/
+*.bak
+*.tmp
+*.temp
